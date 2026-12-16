@@ -1,0 +1,117 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PhoneStore - Toko Handphone</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <header>
+        <nav class="navbar">
+            <h2 class="logo">Phone<span>Store</span></h2>
+
+            <ul class="nav-menu">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#produk">Produk</a></li>
+                <li><a href="#keranjang">Keranjang</a></li>
+                <li><a href="#login">Akun</a></li>
+            </ul>
+
+            <div class="nav-account">
+                <span id="userStatus">Belum login</span>
+                <button id="logoutBtn" class="btn-logout" hidden>Logout</button>
+            </div>
+        </nav>
+    </header>
+
+    <!-- HERO -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <h1>Temukan Smartphone Impianmu</h1>
+            <p>Belanja handphone terbaru dengan harga terbaik hanya di PhoneStore.</p>
+            <a href="#produk" class="btn-primary">Belanja Sekarang</a>
+        </div>
+    </section>
+
+    <!-- LOGIN -->
+    <section class="auth-section" id="login">
+        <div class="auth-card">
+            <h2 id="authTitle">Login Akun</h2>
+            <p>Masuk atau daftar untuk menggunakan PhoneStore.</p>
+
+            <form id="authForm">
+                <input
+                    type="email"
+                    id="email"
+                    placeholder="Masukkan email"
+                    required
+                >
+
+                <input
+                    type="password"
+                    id="password"
+                    placeholder="Masukkan password"
+                    minlength="6"
+                    required
+                >
+
+                <button type="submit" id="authButton">Login</button>
+            </form>
+
+            <p class="auth-switch">
+                <span id="switchText">Belum punya akun?</span>
+                <button type="button" id="switchAuth">Daftar</button>
+            </p>
+
+            <p id="authMessage"></p>
+        </div>
+    </section>
+
+    <!-- PRODUK -->
+    <section class="product-section" id="produk">
+        <h2>Produk Handphone</h2>
+
+        <input
+            type="text"
+            id="searchInput"
+            class="search-input"
+            placeholder="Cari handphone..."
+        >
+
+        <div class="product-container" id="productList">
+            <!-- Produk dibuat melalui script.js -->
+        </div>
+    </section>
+
+    <!-- KERANJANG -->
+    <section class="cart-section" id="keranjang">
+        <h2>Keranjang Belanja</h2>
+
+        <div id="cartList">
+            <p>Keranjang masih kosong.</p>
+        </div>
+
+        <h3>Total: <span id="cartTotal">Rp0</span></h3>
+
+        <button id="checkoutBtn" class="btn-checkout">
+            Checkout
+        </button>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>&copy; 2026 PhoneStore. Semua Hak Dilindungi.</p>
+    </footer>
+
+    <!-- SUPABASE -->
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+
+    <!-- JAVASCRIPT -->
+    <script src="script.js"></script>
+
+</body>
+</html>
