@@ -133,7 +133,7 @@ function updateUserDisplay(user) {
         logoutBtn.hidden = false;
     } else {
         currentUser = null;
-        userStatus.textContent = "Belum login";
+        userStatus.textContent = "";
         logoutBtn.hidden = true;
     }
 }
@@ -184,49 +184,49 @@ const products = [
         id: 1,
         name: "iPhone 15",
         price: 14000000,
-        image: "https://placehold.co/300x220?text=iPhone+15"
+        image: "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcRFA1_tCQjvTDz7Pde_DL94bitZbHYzz5jf_CHghgC07en2KBBLgRuE-Rcl61x1x8_GFK8QRsynMSs6ZcKpOSAJuPsmqyxMfko4U8P7bz0N6wErc5Xe5mKF2Fr5WRNi83aB4VoLmtY&usqp=CAc"
     },
     {
         id: 2,
         name: "Samsung Galaxy S24",
         price: 12000000,
-        image: "https://placehold.co/300x220?text=Samsung+S24"
+        image: "https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcSnVnO30olD_3wv7KqtGHezjssPAZdRJf0IxydG1K1sxVfCWehg8qy55FPUIosm3elSOWVqv-XFFEQbSyLrsIAToBkvPM3z1rm0FSAdYYAu75XwpQS10PHcVQ04v6V152qVrDOZxT6ekA&usqp=CAc"
     },
     {
         id: 3,
         name: "Xiaomi Redmi Note 13",
         price: 2500000,
-        image: "https://placehold.co/300x220?text=Redmi+Note+13"
+        image: "https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcRTNgAsDcgr01vaufQovFWqNC89zLyetEJsE40Hmm4bUozw6rgEJ5N2xL--S3kO6e6JtdCazlajkxkzlG33dBGQq6znxkJEHzFTU6g3u6fC2xh5tTluZj39N6QXqmlED58VxbEYQrg&usqp=CAc  "
     },
     {
         id: 4,
         name: "Oppo Reno 11",
         price: 5000000,
-        image: "https://placehold.co/300x220?text=Oppo+Reno+11"
+        image: "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcQt7yEAUuzOsXhIQ12X-tH6rsFX866D8grKJf3C6q_HN5QihmkAiJrKf8CO0K62N23_zDlx5b5Q8fGD_qdXlFFx4BentLQDBtpyCkROkzUF&usqp=CAc"
     },
     {
         id: 5,
         name: "Vivo V30",
         price: 6000000,
-        image: "https://placehold.co/300x220?text=Vivo+V30"
+        image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQXHgFWMW-WdAxb19PMNH6Ftw4djQD2wObgt_dN90xQ2w&s=10"
     },
     {
         id: 6,
         name: "Realme 12 Pro",
         price: 4500000,
-        image: "https://placehold.co/300x220?text=Realme+12+Pro"
+        image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQMB0oc7GdTiaV9NeMNPhIpuk6_5Xj3nEdMlURvjihnzg&s=10"
     },
     {
         id: 7,
         name: "Infinix Note 40",
         price: 2500000,
-        image: "https://placehold.co/300x220?text=Infinix+Note+40"
+        image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRQDK4_ujQKGtw_QevAc-d5BpUBQoKL90NQM1DewNFNPg&s=10"
     },
     {
         id: 8,
         name: "Poco X6 Pro",
         price: 4000000,
-        image: "https://placehold.co/300x220?text=Poco+X6+Pro"
+        image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT0S5cjxQxqfoKJM-StMPZS47Fr6PZAgbyzPwLJr4AZLQ&s=10"
     }
 ];
 
