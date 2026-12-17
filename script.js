@@ -26,6 +26,7 @@ const switchText = document.getElementById("switchText");
 const authMessage = document.getElementById("authMessage");
 const userStatus = document.getElementById("userStatus");
 const logoutBtn = document.getElementById("logoutBtn");
+const loginSection = document.getElementById("login")
 
 let isRegister = false;
 let currentUser = null;
@@ -101,8 +102,10 @@ authForm.addEventListener("submit", async function (event) {
                 throw result.error;
             }
 
-            authMessage.textContent = "Login berhasil!";
-            authMessage.style.color = "green";
+            alert("Login Berhasil.")
+            // authMessage.textContent = "Login berhasil!";
+            // authMessage.style.color = "green";
+            loginSection.style.display = 'none'
         }
 
         if (result.data.session) {
@@ -152,6 +155,7 @@ logoutBtn.addEventListener("click", async function () {
 
     updateUserDisplay(null);
     alert("Berhasil logout.");
+    loginSection.style.display = 'flex'
 });
 
 // ===============================
